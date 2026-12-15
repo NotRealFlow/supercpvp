@@ -86,5 +86,5 @@ Pick your Bot Tier, Dummy Bot Studio, 1vX Bot Count, Drill, or FFA Sandbox (or c
 
 Fight!
 
-
+(This plugin/mod contains Ai generated code)
 
