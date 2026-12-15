@@ -2,12 +2,6 @@
 
 Whether you are still learning the basics or you are a competitive player, this is the plugin for you!
 
-
-
-⚠️ Quick heads up: Updates have been halted! I may still update this mod/plugin when a new version releases for Minecraft! (Thank you to everyone who has used this plugin/mod!)
-
-
-
 🔥 What It Does
 
 🤖 Bots that fight back!
